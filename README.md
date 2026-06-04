@@ -1,3 +1,4 @@
+Intern ID: CITS724 
 # Customer Segmentation
 
 A Streamlit-based customer segmentation project using K-Means clustering, PCA visualization, business interpretation, and PDF report generation.
